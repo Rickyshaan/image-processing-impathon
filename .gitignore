@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Env
+.env
+.env.*
+venv/
+.venv/
+
+# Image files (use samples only)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# IDE
+.idea/
+.vscode/
